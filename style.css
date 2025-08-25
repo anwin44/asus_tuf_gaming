@@ -1,0 +1,142 @@
+
+    body, html {
+      margin: 0;
+      padding: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: #111;
+      color: #fff;
+      scroll-behavior: smooth;
+    }
+
+    section {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      text-align: center;
+      overflow: hidden;
+      padding: 50px;
+    }
+
+    .parallax {
+      background-attachment: fixed;
+      background-size: cover;
+      background-position: center;
+    }
+
+    /* HERO */
+    .hero {
+      background-image: url('https://wallpaperaccess.com/full/9114460.jpg');
+      flex-direction: row;
+    }
+
+    .hero-text {
+      flex: 1;
+      padding: 20px;
+      text-align: left;
+    }
+
+    .hero-text h1 {
+      font-size: 3rem;
+      color: #ffffff;
+    }
+
+    .hero-text button {
+      margin-top: 20px;
+      padding: 12px 25px;
+      font-size: 1em;
+      background: #ff9800;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    .hero-text button:hover {
+      background: #ffa733;
+      transform: scale(1.1);
+    }
+
+    .hero-img {
+      flex: 1;
+      display: flex;
+      justify-content: center;
+    }
+    .hero-img img {
+      width: 80%;
+      border-radius: 15px;
+      box-shadow: 0 0 25px rgba(255, 152, 0, 0.7);
+      transition: transform 0.5s;
+    }
+    .hero-img img:hover {
+      transform: rotate(5deg) scale(1.05);
+    }
+
+    /* FEATURES */
+    .features {
+      background-image: url('https://cdn.wccftech.com/wp-content/uploads/2023/01/ASUS-TUF-Gaming-2023-Laptop-Lineup-_2.png');
+    }
+    .content {
+      background: rgba(0, 0, 0, 0.6);
+      padding: 40px;
+      border-radius: 12px;
+      max-width: 800px;
+    }
+    .features ul {
+      list-style: none;
+      padding: 0;
+      font-size: 1.2em;
+    }
+    .features li {
+      margin: 10px 0;
+    }
+
+    /* GALLERY */
+    .gallery {
+      background-image: url('https://wallpaperaccess.com/full/1965166.png');
+      flex-direction: column;
+    }
+    .gallery h2 {
+      margin-bottom: 30px;
+      color: #ffffff;
+      font-size: 2.5rem;
+    }
+    .gallery-images {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .gallery-images img {
+      width: 250px;
+      border-radius: 12px;
+      transition: transform 0.4s, box-shadow 0.4s;
+    }
+    .gallery-images img:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 20px #ff5e00;
+    }
+
+    /* STATS */
+    .stats {
+      background-image: url('https://wallpapercave.com/wp/wp10306409.jpg');
+      flex-direction: row;
+      gap: 40px;
+    }
+    .stat-box {
+      background: rgba(0,0,0,0.6);
+      padding: 30px;
+      border-radius: 12px;
+      min-width: 200px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .stat-box:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 15px #ff9800;
+    }
+    .stat-box h3 {
+      font-size: 2.5rem;
+      color: #ff9800;
+      margin-bottom: 10px;
+    }
